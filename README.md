@@ -6,10 +6,10 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 11 |
+| LeetCode | 12 |
 | 프로그래머스 | 0 |
 | HackerRank | 12 |
-| Total | 23 |
+| Total | 24 |
 
 ## Platforms
 
